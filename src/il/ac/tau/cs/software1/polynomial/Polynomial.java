@@ -7,6 +7,7 @@ public class Polynomial {
 
 	private double[] coefficients;
 
+	/* 
 	 * Creates the zero polynomial: p(x) = 0 for every x.
 	 */
 	public Polynomial() {
@@ -32,7 +33,7 @@ public class Polynomial {
 	 * The degree of the zero polynomial is 0.
 	 */
 	public int getDegree() {
-		for (int i = coefficients.length-1; int i >= 0; i--){
+		for (int i = coefficients.length-1; i >= 0; i--){
 			if (coefficients[i] != 0.0){
 				return i;
 			}
