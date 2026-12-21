@@ -17,7 +17,7 @@ public class CollectionsExercise {
 
 		for (int i = 0; i < mapsList.size(); i++){
 			Map<Character, Set<String>> dict = mapsList.get(i);
-			for (Character c: dict.KeySet()){
+			for (Character c: dict.keySet()){
 				Set<String> words = dict.get(c);
 				if (!result.containsKey(c)){
 					result.put(c, 0);
@@ -25,7 +25,7 @@ public class CollectionsExercise {
 				}
 				Map<String, Integer> countIn = counts.get(c);
 				for (String s: words){
-					int newCount = CountIn.getOrDefault(s, 0) + 1;
+					int newCount = countIn.getOrDefault(s, 0) + 1;
 					countIn.put(s, newCount);
 					if (newCount > result.get(c)){
 						result.put(c, newCount);
